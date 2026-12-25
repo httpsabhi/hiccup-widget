@@ -1,6 +1,6 @@
 {
   "name": "hiccup-widget",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Visual bug reporting widget for web apps — core SDK, React/Next.js, Vue 3, and bundled strict-CSP support.",
   "keywords": [
     "bug-report",
@@ -17,7 +17,7 @@
   "homepage": "https://app.abhaykumar.space",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/httpsabhi/hiccup-widget",
+    "url": "git+https://github.com/httpsabhi/hiccup-widget.git",
     "directory": "npm"
   },
   "bugs": {
