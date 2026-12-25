@@ -1,0 +1,6 @@
+{
+  "name": "hiccup-widget",
+  "compatibility_date": "2025-01-01",
+  "assets": { "directory": "./public" },
+  "observability": { "enabled": true }
+}

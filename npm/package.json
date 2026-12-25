@@ -1,0 +1,86 @@
+{
+  "name": "hiccup-widget",
+  "version": "0.1.2",
+  "description": "Visual bug reporting widget for web apps — core SDK, React/Next.js, Vue 3, and bundled strict-CSP support.",
+  "keywords": [
+    "bug-report",
+    "feedback-widget",
+    "screenshot",
+    "session-replay",
+    "nextjs",
+    "react",
+    "vue",
+    "qa",
+    "visual-feedback",
+    "error-tracking"
+  ],
+  "homepage": "https://app.abhaykumar.space",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/httpsabhi/hiccup-widget",
+    "directory": "npm"
+  },
+  "bugs": {
+    "url": "https://github.com/httpsabhi/hiccup-widget/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "./dist/bundle.js",
+    "./dist/bundle.cjs",
+    "./vendor/widget.js"
+  ],
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js",
+      "require": "./dist/react.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./bundle": {
+      "types": "./dist/bundle.d.ts",
+      "import": "./dist/bundle.js",
+      "require": "./dist/bundle.cjs"
+    }
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "vue": ">=3.3.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); fs.copyFileSync('../public/widget.js','vendor/widget.js'); fs.rmSync('dist',{recursive:true,force:true})\" && tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.7.0",
+    "vue": "^3.5.0"
+  }
+}
